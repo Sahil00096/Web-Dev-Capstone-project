@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Restaurants — Foodie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Foodie Home">Foodie</a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="restaurants.html" class="active-link">Restaurants</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="index.html#offers">Offers</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-actions">
+        <a href="auth.html" class="btn btn-outline">Login</a>
+        <a href="auth.html#signup" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+   
+    <section class="page-banner">
+      <div class="container">
+        <h1>All Restaurants Near You</h1>
+        <p>Filter by cuisine, delivery time, or dietary preference.</p>
+      </div>
+    </section>
+
+   
+    <section class="section">
+      <div class="container catalog-layout">
+        
+        <aside class="filter-sidebar" aria-label="Restaurant Filters">
+          <h2>Filters</h2>
+
+          <div class="filter-group">
+            <h3>Cuisine</h3>
+            <label class="check-label"><input type="checkbox" checked> Pizza &amp; Italian</label>
+            <label class="check-label"><input type="checkbox"> North Indian</label>
+            <label class="check-label"><input type="checkbox"> Burgers &amp; Fast Food</label>
+            <label class="check-label"><input type="checkbox"> Chinese &amp; Momos</label>
+            <label class="check-label"><input type="checkbox"> Sushi &amp; Asian</label>
+          </div>
+
+          <div class="filter-group">
+            <h3>Dietary</h3>
+            <label class="check-label"><input type="checkbox"> Pure Veg Only</label>
+            <label class="check-label"><input type="checkbox"> Rating 4.5+</label>
+            <label class="check-label"><input type="checkbox"> Free Delivery</label>
+          </div>
+
+          <div class="filter-group">
+            <h3>Sort By</h3>
+            <label class="check-label"><input type="radio" name="sort" checked> Fastest Delivery</label>
+            <label class="check-label"><input type="radio" name="sort"> Highest Rated</label>
+            <label class="check-label"><input type="radio" name="sort"> Cost: Low to High</label>
+          </div>
+        </aside>
+
+        
+        <div class="catalog-grid">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80" alt="Wood-fired pizza from Pizza Palace">
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Pizza Palace</h3>
+                <span class="badge-time">25 mins</span>
+              </div>
+              <p class="cuisine">Pizza, Italian, Garlic Bread</p>
+              <div class="card-meta">
+                <span class="rating">★ 4.8</span>
+                <a href="menu.html" class="text-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Double cheeseburger from Burger Hub">
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Burger Hub</h3>
+                <span class="badge-time">20 mins</span>
+              </div>
+              <p class="cuisine">Burgers, Fries, Cold Coffee</p>
+              <div class="card-meta">
+                <span class="rating">★ 4.6</span>
+                <a href="menu.html" class="text-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80" alt="Paneer tikka masala from Spice Route">
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Spice Route</h3>
+                <span class="badge-time">30 mins</span>
+              </div>
+              <p class="cuisine">North Indian, Tandoor, Biryani</p>
+              <div class="card-meta">
+                <span class="rating">★ 4.5</span>
+                <a href="menu.html" class="text-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=600&q=80" alt="Sushi platter from Sushi World">
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Sushi World</h3>
+                <span class="badge-time">35 mins</span>
+              </div>
+              <p class="cuisine">Sushi, Japanese, Ramen</p>
+              <div class="card-meta">
+                <span class="rating">★ 4.7</span>
+                <a href="menu.html" class="text-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80" alt="Hyderabadi biryani pot from Royal Biryani">
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Royal Biryani</h3>
+                <span class="badge-time">28 mins</span>
+              </div>
+              <p class="cuisine">Biryani, Kebabs, Mughlai</p>
+              <div class="card-meta">
+                <span class="rating">★ 4.7</span>
+                <a href="menu.html" class="text-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80" alt="Glazed donuts and pastries from Sugar Rush">
+            <div class="card-body">
+              <div class="card-header">
+                <h3>Sugar Rush Bakery</h3>
+                <span class="badge-time">18 mins</span>
+              </div>
+              <p class="cuisine">Waffles, Brownies, Donuts</p>
+              <div class="card-meta">
+                <span class="rating">★ 4.9</span>
+                <a href="menu.html" class="text-link">View Menu &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">Foodie</a>
+        <p>Fresh meals from top kitchens delivered right to your doorstep.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="restaurants.html">Restaurants</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="auth.html">Login / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Foodie Delivery App. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Palace Menu — Foodie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Foodie Home">Foodie</a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="restaurants.html">Restaurants</a></li>
+          <li><a href="menu.html" class="active-link">Menu</a></li>
+          <li><a href="index.html#offers">Offers</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="auth-actions">
+        <a href="auth.html" class="btn btn-outline">Login</a>
+        <a href="auth.html#signup" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+   
+    <section class="page-banner">
+      <div class="container restaurant-hero">
+        <div>
+          <span class="badge-time">25–30 mins delivery</span>
+          <h1>Pizza Palace</h1>
+          <p>Wood-Fired Pizzas, Fresh Pasta, Garlic Bread &bull; Sector 14 &bull; ★ 4.8 (1,200+ ratings)</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section">
+      <div class="container menu-layout">
+        
+        <div class="menu-list">
+          <h2 class="section-title">Recommended Dishes</h2>
+
+          <article class="menu-item-card">
+            <div class="menu-item-info">
+              <span class="veg-tag">● VEG</span>
+              <h3>Margherita Farmhouse Pizza</h3>
+              <p class="price-tag">₹299</p>
+              <p class="item-desc">Hand-tossed sourdough crust topped with fresh mozzarella, roasted bell peppers, sweet corn, and basil.</p>
+            </div>
+            <div class="menu-item-media">
+              <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=300&q=80" alt="Margherita Farmhouse Pizza">
+              <button type="button" class="btn btn-outline btn-sm">+ Add</button>
+            </div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-item-info">
+              <span class="veg-tag">● VEG</span>
+              <h3>Paneer Tikka &amp; Onion Pizza</h3>
+              <p class="price-tag">₹349</p>
+              <p class="item-desc">Tandoori marinated paneer cubes, crunchy red onions, spicy mint mayo drizzle, and extra cheddar.</p>
+            </div>
+            <div class="menu-item-media">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=300&q=80" alt="Paneer Tikka Pizza">
+              <button type="button" class="btn btn-outline btn-sm">+ Add</button>
+            </div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-item-info">
+              <span class="veg-tag">● VEG</span>
+              <h3>Stuffed Cheese Garlic Bread</h3>
+              <p class="price-tag">₹169</p>
+              <p class="item-desc">Freshly baked herb breadsticks stuffed with molten mozzarella and jalapenos, served with cheesy dip.</p>
+            </div>
+            <div class="menu-item-media">
+              <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigXALPyWA1xVzK5xRki3qhk4AzT5cGKvYqzuF72r3ANSVe7GsRosdMYWJS-Gk_jz22l-RlQSTBPPV3b_qr1En8fe0btTOhlXgNRZ0fGR9r1Zt8OnAloJUfMjFfas-3T00n8P20wbQWAAXR/s2048/IMG_3521.jpeg" alt="Stuffed Cheese Garlic Bread">
+              <button type="button" class="btn btn-outline btn-sm">+ Add</button>
+            </div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-item-info">
+              <span class="veg-tag">● VEG</span>
+              <h3>Hot Choco Lava Cake</h3>
+              <p class="price-tag">₹119</p>
+              <p class="item-desc">Warm dark chocolate sponge cake with a rich gooey melted chocolate center.</p>
+            </div>
+            <div class="menu-item-media">
+              <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=300&q=80" alt="Hot Choco Lava Cake">
+              <button type="button" class="btn btn-outline btn-sm">+ Add</button>
+            </div>
+          </article>
+        </div>
+
+        
+        <aside class="cart-box" aria-label="Your Order Summary">
+          <h2>Your Cart</h2>
+          <p class="cart-sub">From <strong>Pizza Palace</strong></p>
+
+          <ul class="cart-items">
+            <li>
+              <span>1 &times; Paneer Tikka Pizza</span>
+              <span>₹349</span>
+            </li>
+            <li>
+              <span>1 &times; Cheese Garlic Bread</span>
+              <span>₹169</span>
+            </li>
+          </ul>
+
+          <div class="cart-totals">
+            <div class="total-row">
+              <span>Item Total</span>
+              <span>₹518</span>
+            </div>
+            <div class="total-row">
+              <span>Delivery Fee</span>
+              <span class="free-text">FREE</span>
+            </div>
+            <div class="total-row grand-total">
+              <span>To Pay</span>
+              <span>₹518</span>
+            </div>
+          </div>
+
+          <a href="auth.html" class="btn btn-primary btn-block">Proceed to Checkout</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">Foodie</a>
+        <p>Fresh meals from top kitchens delivered right to your doorstep.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="restaurants.html">Restaurants</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="auth.html">Login / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Foodie Delivery App. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
